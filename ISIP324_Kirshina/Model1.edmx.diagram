@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="720baf462f1e45a9a04ec694ccc0c1a8" Name="Diagram1" ZoomLevel="121">
+        <EntityTypeShape EntityType="PrSiSharpModel.Address" Width="1.5" PointX="1.5" PointY="13.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PrSiSharpModel.Cart" Width="1.5" PointX="3" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="PrSiSharpModel.CartItem" Width="1.5" PointX="0.75" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="PrSiSharpModel.Category" Width="1.5" PointX="1.5" PointY="10.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PrSiSharpModel.Order" Width="1.5" PointX="6" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PrSiSharpModel.OrderDetail" Width="1.5" PointX="3.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PrSiSharpModel.Product" Width="1.5" PointX="1.5" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="PrSiSharpModel.PVZ" Width="1.5" PointX="3.75" PointY="13.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PrSiSharpModel.Status" Width="1.5" PointX="8.25" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="PrSiSharpModel.sysdiagrams" Width="1.5" PointX="3.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="PrSiSharpModel.User" Width="1.5" PointX="0.75" PointY="4" IsExpanded="true" />
+        <AssociationConnector Association="PrSiSharpModel.FK_PVZ_Address" ManuallyRouted="false" />
+        <AssociationConnector Association="PrSiSharpModel.FK_Cart_CartItem" ManuallyRouted="false" />
+        <AssociationConnector Association="PrSiSharpModel.FK_Cart_User" ManuallyRouted="false" />
+        <AssociationConnector Association="PrSiSharpModel.FK_CartItem_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="PrSiSharpModel.FK_Product_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="PrSiSharpModel.FK_Order_OrderDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="PrSiSharpModel.FK_Order_PVZ" ManuallyRouted="false" />
+        <AssociationConnector Association="PrSiSharpModel.FK_Order_User" ManuallyRouted="false" />
+        <AssociationConnector Association="PrSiSharpModel.FK_Status_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="PrSiSharpModel.FK_OrderDetail_Product" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
