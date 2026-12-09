@@ -6,7 +6,16 @@
         xmlns:local="clr-namespace:Pr9"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <StackPanel>
-        
-    </StackPanel>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="10*"/>
+            <RowDefinition Height="80*"/>
+            <RowDefinition Height="10*"/>
+        </Grid.RowDefinitions>
+        <Frame Grid.Row="1" x:Name="MainFrame" Source="Pages/Catalog.xaml" Navigated="MainFrame_OnNavigated" NavigationUIVisibility="Hidden"/>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="20, 10, 20, 15">
+            <Button x:Name="BackButton" Content="Назад" Click="BackButton_OnClick" Margin="0,0,10,0"/>
+            <Button x:Name="NextButton" Content="Далее" Click="NextButton_OnClick"/>
+        </StackPanel>
+    </Grid>
 </Window>

@@ -7,8 +7,23 @@
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="Catalog">
-
-    <Grid>
-        
-    </Grid>
+    <ListView x:Name="listProducts" Margin="10" BorderThickness="0" ScrollViewer.HorizontalScrollBarVisibility="Disabled" d:ItemsSource="{d:SampleData ItemCount=5}">
+        <ListView.ItemsPanel>
+            <ItemsPanelTemplate>
+                <WrapPanel/>
+            </ItemsPanelTemplate>
+        </ListView.ItemsPanel>
+        <ListView.ItemTemplate>
+            <DataTemplate>
+                <Border Width="200" Margin="10" Padding="10" BorderBrush="gray" BorderThickness="2">
+                    <StackPanel>
+                        <Image MaxWidth="100" MaxHeight="100" Source="{Binding Image}"/>
+                        <TextBlock Text="{Binding Name}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,5,0,0"/>
+                        <TextBlock Text="{Binding Price, StringFormat={}{0} руб}"/>
+                        <Button Content="В корзину" Margin="0,3,0,0" Click="AddToCart_Click"/>
+                    </StackPanel>
+                </Border>
+            </DataTemplate>
+        </ListView.ItemTemplate>
+    </ListView>
 </Page>

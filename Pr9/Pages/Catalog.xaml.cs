@@ -23,6 +23,37 @@ namespace Pr9.Pages
         public Catalog()
         {
             InitializeComponent();
+            List<Product> products = Core.Context.Product.ToList();
+            listProducts.ItemsSource= products;
+            DataContext = this;
+        }
+
+        private void AddToCart_Click(object sender, System.Windows.RoutedEventArgs e)
+        {
+            Button button = (Button)sender;
+            Product product = (Product)button.DataContext;
+            OrderItem found = null;
+            foreach (OrderItem item in MainWindow.OrderItem)
+            {
+                if (item.ProductID == product.ID)
+                {
+                    found = item;
+                    break;
+                }
+            }
+            if (found != null)
+            {
+                found.Quantity += 1;
+            }
+            else
+            {
+                OrderItem newItem = new OrderItem();
+                newItem.ProductID = product.ID;
+                newItem.Product = product;
+                newItem.Quantity = 1;
+                newItem.Price = product.Price;
+                MainWindow.OrderItem.Add(newItem);
+            }
         }
     }
 }

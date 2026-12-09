@@ -7,6 +7,6 @@ namespace ISIP324_Kirshina
 {
     internal class Core
     {
-        public static Pr9Entities1 Context = new Pr9Entities1();
+        public static Pr92Entities Context = new Pr92Entities();
     }
 }

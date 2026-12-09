@@ -23,6 +23,16 @@ namespace Pr9.Pages
         public Korzina()
         {
             InitializeComponent();
+            listOrders.ItemsSource = MainWindow.OrderItem.Select(i => new
+            {
+                Product = i.Product,
+                Quantity = i.Quantity,
+                Price = i.Price,
+                Sum = i.Price * i.Quantity
+            }).ToList();
+
+            textTotal.Text = $"Итого: {MainWindow.CartTotal} руб";
+            DataContext = this;
         }
     }
 }
